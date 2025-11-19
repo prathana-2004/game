@@ -1,0 +1,14 @@
+flask==3.0.0
+flask-cors==4.0.0
+flask-jwt-extended==4.6.0
+flask-bcrypt==1.0.1
+python-chess==1.999
+stockfish==15.0.0
+torch==2.1.0
+stable-baselines3==2.1.0
+gym==0.26.2
+numpy==1.24.3
+pandas==2.0.3
+python-dotenv==1.0.0
+werkzeug==3.0.1
+
